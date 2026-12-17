@@ -1,0 +1,28 @@
+{
+ "extractor": {
+  "base-directory": "@OUTPUT@",
+  "twitter": {
+   "cookies": "@COOKIES@",
+   "cookies-update": true,
+   "videos": true,
+   "previews": false,
+   "retweets": false,
+   "quoted": false,
+   "text-tweets": false,
+   "articles": false,
+   "file-filter": "extension == 'mp4'",
+   "directory": [
+    "@DIR@",
+    "{author[name]}"
+   ],
+   "filename": "{date:%Y%m%d}_{author[name]}_{tweet_id}_{num}.{extension}",
+   "archive": "@ARCHIVE@",
+   "sleep-request": 1.0,
+   "ratelimit": "wait"
+  }
+ },
+ "downloader": {
+  "retries": 3,
+  "timeout": 30
+ }
+}

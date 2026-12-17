@@ -1,0 +1,26 @@
+# runtime / private data - never commit these
+cookies.txt
+browser-profile/
+logs/
+archive.sqlite3
+status.json
+settings.json
+gui-config.json
+config.json
+config_follow.json
+_eff_*.json
+data/
+data_root.txt
+avatars/
+thumbs/
+vlc64/
+ffmpeg/
+dist/
+build/
+build_tmp/
+*.spec
+*.exe
+__pycache__/
+*.pyc
+.venv/
+venv/

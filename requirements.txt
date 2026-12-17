@@ -1,0 +1,6 @@
+gallery-dl>=1.27.0
+playwright>=1.40.0
+Pillow>=10.0.0
+
+# Optional extras
+# python-vlc>=3.0.0   # built-in video player (also needs a matching VLC runtime)
